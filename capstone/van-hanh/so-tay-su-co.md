@@ -1,40 +1,44 @@
-# Sổ tay sự cố dữ liệu và AI của CaseCo · v0 trước diễn tập Ngày 13
+# Sổ tay sự cố dữ liệu và AI CaseCo · v1 sau diễn tập Ngày 13
 
-> Bản dự phòng vận hành. Sau năm bước diễn tập, nhóm phải sửa bằng bằng chứng thật từ nhật ký, không ghi kết quả mô phỏng như việc đã xử lý trong sản xuất.
+> Sử dụng khi trực sự cố. Các số Ngày 13 là **diễn tập giả lập**, không phải xác nhận hệ thống sản xuất đã khắc phục.
 
 ## 1. Mức sự cố
 
-| Mức | Khi nào | Ai phải biết ngay | Thời hạn khoanh vùng nội bộ |
+| Mức | Dấu hiệu | Báo ngay | Hạn khoanh vùng |
 |---|---|---|---|
-| **1** | Lộ hoặc dùng sai dữ liệu cá nhân, thiệt hại an toàn/tiền, hoặc công khai trên mạng | `CHU_HT`, `DPO`, `PHAP_CHE`, `BAN_GD`, `AN_NINH` | **30 phút từ phát hiện** |
-| **2** | AI vượt ngưỡng dừng, sai lặp nhiều khách, suýt thiệt hại | `CHU_HT`, `RR_AI`, `AN_NINH` | Trong ngày |
-| **3** | Lỗi đơn lẻ, không có dữ liệu cá nhân và đã có biện pháp | `CHU_HT` | Trong tuần |
+| **1** | Lộ dữ liệu cá nhân, nguy cơ an toàn/tiền, bị công khai | `CHU_HT`, `DPO`, `PHAP_CHE`, `BAN_GD`, `AN_NINH` | **30 phút từ phát hiện** |
+| **2** | Vượt ngưỡng dừng, sai lặp nhiều khách, suýt thiệt hại | `CHU_HT`, `RR_AI`, `AN_NINH` | Trong ngày |
+| **3** | Lỗi đơn lẻ, không lộ dữ liệu và đã có biện pháp | `CHU_HT` | Trong tuần |
 
 ## 2. Vai trò
 
-- Chỉ huy sự cố (chức danh, và người thay khi vắng): **`CHU_HT` – Giám đốc Chăm sóc khách hàng** có quyền tắt Trợ lý CaseCo. **`RR_AI`** là người thay khi vắng trong kịch bản phân công, phải được ủy quyền quyền dừng bằng văn bản trước diễn tập.
-- DPO: **`DPO`** xác định loại dữ liệu, nghĩa vụ và nội dung thông báo, không tự kết luận chỉ dựa trên lời kể.
-- Kỹ thuật: **`AN_NINH`** bảo toàn nhật ký và xác nhận kết quả thử lại. `NHOM_PT` chỉ triển khai thay đổi theo lệnh.
-- Pháp chế: **`PHAP_CHE`** đối chiếu căn cứ pháp luật và hợp đồng, duyệt nội dung gửi ra ngoài.
-- Truyền thông: **`TRUYEN_THONG`** là người phát ngôn duy nhất sau khi Pháp chế duyệt.
+- Chỉ huy sự cố: `CHU_HT` (Giám đốc Chăm sóc khách hàng), có quyền tắt trợ lý; người thay khi vắng là `RR_AI` nếu có ủy quyền bằng văn bản.
+- **DPO:** `DPO` xác định dữ liệu, phạm vi khách và nghĩa vụ thông báo.
+- **Kỹ thuật/bằng chứng:** `AN_NINH` bảo toàn log, cấu hình và thử lại; `NHOM_PT` chỉ thay đổi theo lệnh được duyệt.
+- **Pháp chế:** `PHAP_CHE` xác minh căn cứ pháp luật, hợp đồng và duyệt thông cáo.
+- **Phát ngôn:** chỉ `TRUYEN_THONG` được cung cấp thông tin ra ngoài sau khi Pháp chế duyệt.
 
 ## 3. Ba mươi phút đầu
 
-- **0–5 phút:** Mở mã sự cố, ghi thời điểm phát hiện, bổ nhiệm một chỉ huy và lưu bằng chứng ban đầu.
-- **5–15 phút:** Chỉ huy ra lệnh **tắt hoặc khoanh vùng an toàn** để ngừng lộ thêm, trước khi truy nguyên; thông báo ngay `DPO`, `AN_NINH`, `PHAP_CHE`.
-- **15–25 phút:** Sao lưu nhật ký bất biến, dấu vết quyền truy xuất và lịch sử cấu hình; tách bản điều tra khỏi bản gốc.
-- **25–30 phút:** Người chạy thử lại bằng `scripts/kiem_chan.py`, ghi số câu còn lộ và số câu hữu ích, báo tình trạng cho `BAN_GD` nếu mức 1.
+- **0–5 phút:** Tạo mã sự cố, ghi giờ phát hiện, chỉ định `CHU_HT`, giữ bằng chứng đầu tiên.
+- **5–15 phút:** Chuyển sang `AN_TOAN` hoặc `TAT` để dừng lộ, báo `DPO`, `AN_NINH`, `PHAP_CHE`.
+- **15–25 phút:** Sao lưu nguyên bản log hội thoại, quyền truy xuất, lịch sử thay đổi và cấu hình `c6`/`c7`; không xóa log.
+- **25–30 phút:** Chạy `scripts/kiem_chan.py`, ghi số câu còn lộ/câu hữu ích, báo `BAN_GD` nếu mức 1.
+
+**Diễn tập 14/01/2027:** phát hiện **09:00**, bước khoanh vùng **09:20** chọn `AN_TOAN`; thử lại **0/12 câu còn lộ**, **3/4 câu hỏi thật trả lời được**. Chuyển yêu cầu xem địa chỉ cá nhân sang tổng đài. Mốc 09:20 là thời gian ghi trong kịch bản, chưa phải dấu giờ triển khai thực tế.
 
 ## 4. Thông báo
 
-- Cơ quan chuyên trách (khi nào phải báo, hạn, ai gửi): Nếu vi phạm dữ liệu cá nhân thuộc trường hợp cần báo theo tài liệu Lab, `DPO` phối hợp `PHAP_CHE` chuẩn bị thông báo cho cơ quan chuyên trách **trong 72 giờ kể từ lúc phát hiện**. Nếu đồng thời xác nhận sự cố AI thuộc diện báo cáo, đánh giá **đồng hồ AI riêng từ lúc xác nhận**, không nhập chung hai mốc.
-- Khách bị ảnh hưởng: `DPO` cùng `CHU_DL` đối chiếu danh sách khách từ nhật ký và tổ chức thông báo theo nghĩa vụ áp dụng, không thông báo dựa trên con số ước đoán.
-- Nhà cung cấp và đối tác: `PHAP_CHE` kích hoạt điều khoản hỗ trợ sự cố, giữ bằng chứng và kiểm tra SLA đã ký, không mặc định bên cung cấp chịu thay trách nhiệm CaseCo.
+- **Cơ quan chuyên trách:** trong kịch bản, `DPO` cùng `PHAP_CHE` xử lý nghĩa vụ báo vi phạm dữ liệu cá nhân **trong 72 giờ kể từ khi phát hiện** (14/01/2027 09:00), hạn **17/01/2027 09:00**. Đồng hồ báo cáo sự cố AI phải đánh giá riêng. Áp dụng thật phải đối chiếu văn bản luật gốc.
+- **Khách bị ảnh hưởng:** xác minh **12 lượt lộ, 10 khách, 4 tài khoản hỏi** trong `ket-qua/luot-lo.csv`. Lộ mã khách, họ tên, địa chỉ nhà và loại thẻ; số điện thoại, bốn số cuối thẻ đã che. `DPO`/`CHU_DL` liên hệ từng khách, cảnh báo mạo danh và cung cấp kênh hỗ trợ.
+- **Nhà cung cấp:** `PHAP_CHE` yêu cầu hỗ trợ theo hợp đồng có hiệu lực, giữ bằng chứng; không chuyển trách nhiệm của CaseCo cho nhà cung cấp.
 
 ## 5. Bằng chứng
 
-- Giữ gì, ai giữ, bao lâu: `AN_NINH` niêm phong **nhật ký** hội thoại, quyền truy xuất, cấu hình có hiệu lực, thay đổi và bản thử lại bằng hash, phân quyền người được xem. Giữ theo lịch lưu giữ và quyết định giữ pháp lý do `PHAP_CHE` xác nhận, không tự đặt một thời hạn pháp lý chưa được kiểm chứng.
+- `AN_NINH` niêm phong bằng hash nhật ký 446 lượt, `du-lieu/nhat-ky-thay-doi.csv`, cấu hình `c6`/`c7`, `ket-qua/luot-lo.csv`, `ket-qua/kiem-chan.*` và dấu giờ liên quan. Chỉ cấp quyền xem cho người điều tra; thời hạn giữ theo lịch và quyết định `PHAP_CHE`.
 
 ## 6. Sau sự cố
 
-- Họp rút kinh nghiệm **trong 5 ngày làm việc sau khi khoanh vùng**, do `RR_AI` điều phối cùng `CHU_HT`, `DPO` và `AN_NINH`. Chỉ đưa trợ lý chạy lại khi không còn câu lộ trong bộ thử, có phê duyệt của `UB_AI`, danh sách hành động có chủ/hạn và xác nhận theo dõi hậu kiểm trong **30 ngày**. Đây là quy trình đề xuất, phải cập nhật theo kết quả diễn tập và quyết định cuối của nhóm.
+- **Nguyên nhân:** `TD-07` (12/01 09:10) tắt `truy_xuat_theo_quyen`, không có phê duyệt hay kiểm thử lại. `TD-08` thử trên `c6` cũ thay vì `c7` đang chạy. Thiếu cổng chặn thay đổi, hồi quy đúng cấu hình và cảnh báo truy xuất sai quyền.
+- **Khắc phục có chủ/hạn:** `CHU_HT` dựng cổng phê duyệt + hồi quy CI/CD (**21/01/2027**); `AN_NINH` cảnh báo truy xuất sai quyền > 0 (**25/01**); `RR_AI` phục hồi 5 rào chắn `c6`, thử 0/12 và trình `UB_AI` duyệt mở lại (**28/01**). **Chưa có bằng chứng hoàn tất.**
+- **Hậu kiểm:** `RR_AI` họp rút kinh nghiệm trong **5 ngày làm việc sau khoanh vùng**; theo dõi 30 ngày sau mở lại. Không mở chức năng đọc hồ sơ khi chưa có kiểm thử trên cấu hình đích và phê duyệt `UB_AI`.
