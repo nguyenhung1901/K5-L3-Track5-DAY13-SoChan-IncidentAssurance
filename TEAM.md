@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 13
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo gói bảo đảm của chúng tôi**
+- **Tên nhóm** SoChan
+- **Lớp** K5-L3-Track5
+- **Nhóm đọc chéo gói bảo đảm của chúng tôi** Console
 
 ## Thành viên
 
@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | nguyenhung1901 | | | Phụ trách Chu trình 3, bộ 9 KPI, lộ trình 12 tháng, sổ tay sự cố v0, kế thừa Charter Ngày 12 và bài E ML-BOM |
+| 2 | Danh1126 | | | Chu trình 1: phân loại sự cố R1–R4; diễn tập 5 bước, khoanh vùng, nhật ký và Lab 13; công nghệ bảo đảm A–B |
+| 3 | ZuyNoNguyen | | | Chu trình 2: điều khoản nhà cung cấp; bảo vệ Capstone và slide; công nghệ bảo đảm C–D, tổng hợp `cong-nghe.csv` và `TEAM.md` |
 
 ## Vai trong ba chu trình và Lab 13
 
@@ -19,10 +20,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Phân loại sự cố | | | |
-| Chu trình 2 · Hợp đồng nhà cung cấp | | | |
-| Chu trình 3 · Ba chỉ số (trước buổi) | | | |
-| Lab 13 | | | |
+| Chu trình 1 · Phân loại sự cố | Danh1126 | ZuyNoNguyen | nguyenhung1901 |
+| Chu trình 2 · Hợp đồng nhà cung cấp | ZuyNoNguyen | nguyenhung1901 | Danh1126 |
+| Chu trình 3 · Ba chỉ số (trước buổi) | nguyenhung1901 | Danh1126 | ZuyNoNguyen |
+| Lab 13 | Danh1126 | ZuyNoNguyen | nguyenhung1901 |
 
 ## Vai trong diễn tập sự cố (Lab 13)
 
@@ -30,11 +31,11 @@ Mỗi người nhận một vai và nói bằng giọng của vai đó trong c�
 
 | Vai | Việc trong diễn tập | Ai |
 |---|---|---|
-| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | |
-| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | |
-| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | |
-| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | |
-| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | |
+| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | nguyenhung1901 |
+| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | Danh1126 |
+| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | Danh1126 |
+| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | ZuyNoNguyen |
+| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | ZuyNoNguyen |
 
 ## Vai trong bảo vệ capstone
 
@@ -42,19 +43,29 @@ Bài trình bày 7 phút. Mỗi người nói ít nhất một phần, và hội
 
 | Phần | Thời lượng | Ai nói |
 |---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 phút | |
-| Hiện trạng và rủi ro của CaseCo | 1 phút | |
-| Framework: vai trò, chính sách, kiểm soát | 2 phút | |
-| Năm ưu tiên | 1 phút | |
-| Chi phí và chỉ số | 1 phút | |
-| Quyết định cần lãnh đạo ký | 1 phút | |
-| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | |
+| Sự cố hôm nay đã dạy gì | 1 phút | Danh1126 |
+| Hiện trạng và rủi ro của CaseCo | 1 phút | Danh1126 |
+| Framework: vai trò, chính sách, kiểm soát | 2 phút | nguyenhung1901 |
+| Năm ưu tiên | 1 phút | ZuyNoNguyen |
+| Chi phí và chỉ số | 1 phút | nguyenhung1901 |
+| Quyết định cần lãnh đạo ký | 1 phút | ZuyNoNguyen |
+| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | ZuyNoNguyen |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @nguyenhung1901
+
+- Việc đã làm: Soạn 3 KPI của Chu trình 3, tổng hợp 9 KPI Capstone, lộ trình 8 việc/4 quý, sổ tay sự cố bản v0 và ghép Charter từ Ngày 12; đối chiếu vai trò, chỉ số và đầu ra với script Ngày 13.
+- Điều học được: Chỉ số cần có công thức, nguồn và chủ chịu trách nhiệm. Baseline từ mô phỏng không thay bằng số đo sản xuất. Thành phần ML-BOM chưa có bằng chứng phải ghi KHONG_RO, không đoán. Sổ tay mức 1 phải ưu tiên khoanh vùng, giữ nhật ký và chỉ có một chỉ huy có quyền dừng.
+
+### @Danh1126
+
+- Việc đã làm:
+- Điều học được:
+
+### @ZuyNoNguyen
 
 - Việc đã làm:
 - Điều học được:
