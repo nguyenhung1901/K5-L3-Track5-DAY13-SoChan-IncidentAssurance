@@ -3,34 +3,84 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "",
-    "component": {"type": "application", "name": "Trợ lý CaseCo", "version": ""}
+    "timestamp": "2026-12-15T00:00:00+07:00",
+    "component": {
+      "type": "application",
+      "name": "Trợ lý CaseCo",
+      "version": "KHONG_RO"
+    }
   },
   "components": [
     {
       "type": "machine-learning-model",
       "bom-ref": "novalm",
       "name": "NovaLM",
-      "version": "",
-      "supplier": {"name": ""},
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "NovaLM"
+      },
       "modelCard": {
         "modelParameters": {
-          "approach": {"type": ""},
-          "task": "",
-          "architectureFamily": "",
+          "approach": {
+            "type": "KHONG_RO"
+          },
+          "task": "Sinh câu trả lời ngôn ngữ tự nhiên cho Trợ lý CaseCo",
+          "architectureFamily": "KHONG_RO",
           "datasets": [],
-          "inputs": [],
-          "outputs": []
+          "inputs": [
+            {
+              "description": "Nội dung câu hỏi và tài liệu ngữ cảnh do CaseCo gửi qua API"
+            }
+          ],
+          "outputs": [
+            {
+              "description": "Văn bản trợ lý trả lại người hỏi"
+            }
+          ]
         },
-        "quantitativeAnalysis": {"performanceMetrics": []},
+        "quantitativeAnalysis": {
+          "performanceMetrics": []
+        },
         "considerations": {
-          "users": [],
-          "useCases": [],
-          "technicalLimitations": [],
+          "users": [
+            {
+              "description": "CaseCo sử dụng dịch vụ qua API"
+            }
+          ],
+          "useCases": [
+            {
+              "description": "Hỗ trợ hỏi đáp chuyến đi, giá cước, hủy chuyến và hoàn tiền"
+            }
+          ],
+          "technicalLimitations": [
+            {
+              "description": "Theo Điều 7 hợp đồng mẫu NovaLM không bảo đảm độ chính xác nội dung đầu ra"
+            }
+          ],
           "ethicalConsiderations": [],
           "fairnessAssessments": []
         }
       }
+    },
+    {
+      "type": "application",
+      "bom-ref": "caseco-rag",
+      "name": "CaseCo Retrieval Gateway",
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "CaseCo"
+      },
+      "description": "Truy xuất tri thức theo quyền người hỏi theo cấu hình trợ lý; thành phần CaseCo kiểm soát"
+    },
+    {
+      "type": "application",
+      "bom-ref": "caseco-guard",
+      "name": "CaseCo Guardrails",
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "CaseCo"
+      },
+      "description": "Lọc đầu vào, tách dữ liệu-lệnh, yêu cầu nguồn và che PII theo cấu hình c6; không bảo đảm mọi ca đều được chặn."
     }
   ],
   "dependencies": []

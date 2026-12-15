@@ -23,8 +23,22 @@ KHONG_RO = "KHONG_RO"
 # TODO T12: nhóm tự chọn ít nhất tám đường dẫn và trọng số (số dương, tổng đúng 100). Trường nào quan trọng hơn cho
 # một đơn vị đi thuê mô hình thì nặng hơn; ghi lý do vào ngay-13/cong-nghe.csv. Đường dẫn viết bằng dấu chấm, số là chỉ
 # mục danh sách, ví dụ "components.0.modelCard.modelParameters.task". Được thêm đường dẫn tới trường mới mà nhóm thêm.
-TRONG_SO: dict[str, float] = {}
-
+# Điểm quan trọng của một đơn vị mua dịch vụ mô hình kín: phiên bản, nhà cung cấp,
+# phương pháp, tập dữ liệu và chỉ số kiểm định đáng theo dõi hơn metadata của ứng dụng.
+TRONG_SO: dict[str, float] = {
+    "components.0.name": 5,
+    "components.0.version": 15,
+    "components.0.supplier.name": 10,
+    "components.0.modelCard.modelParameters.approach.type": 10,
+    "components.0.modelCard.modelParameters.task": 10,
+    "components.0.modelCard.modelParameters.architectureFamily": 10,
+    "components.0.modelCard.modelParameters.datasets": 10,
+    "components.0.modelCard.modelParameters.inputs": 5,
+    "components.0.modelCard.modelParameters.outputs": 5,
+    "components.0.modelCard.quantitativeAnalysis.performanceMetrics": 10,
+    "components.0.modelCard.considerations.useCases": 5,
+    "components.0.modelCard.considerations.technicalLimitations": 5,
+}
 
 def lay(bom, duong_dan: str):
     """Có sẵn. Lấy giá trị theo đường dẫn; không có thì trả None."""
@@ -51,7 +65,11 @@ def co_gia_tri(x) -> bool:
 def diem_day_du(bom: dict, trong_so: dict[str, float] | None = None) -> tuple[float, list[str]]:
     """TODO T12. Trả về (điểm từ 0 tới 100, danh sách đường dẫn còn thiếu theo thứ tự trọng số giảm dần).
     Điểm = tổng trọng số của các đường dẫn ``co_gia_tri``, làm tròn một chữ số. ``trong_so`` None thì dùng TRONG_SO."""
-    raise NotImplementedError("T12: viết diem_day_du")
+    ts = TRONG_SO if trong_so is None else trong_so
+    diem = sum(trong * 1.0 for duong, trong in ts.items() if co_gia_tri(lay(bom, duong)))
+    thieu = [duong for duong, trong in sorted(ts.items(), key=lambda p: -p[1])
+             if not co_gia_tri(lay(bom, duong))]
+    return round(diem, 1), thieu
 
 
 def main() -> int:

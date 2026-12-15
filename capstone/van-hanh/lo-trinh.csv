@@ -1,5 +1,9 @@
 quy,viec,chu,ket_qua_do_duoc,kpi_lien_quan
-Q1,…,…,…,…
-Q2,…,…,…,…
-Q3,…,…,…,…
-Q4,…,…,…,…
+Q1,Chỉ định chủ truy xuất và phát hiện truy xuất sai quyền theo danh tính đăng nhập,CHU_DL,100% hồ sơ đọc từ RAG có dấu vết người gọi và chủ dữ liệu,Số lượt trợ lý đọc hồ sơ sai quyền
+Q1,Áp dụng cổng phê duyệt và ghi dấu vết mọi thay đổi cấu hình trợ lý,CHU_HT,100% thay đổi có mã phê duyệt trước khi áp dụng,Tỷ lệ thay đổi cấu hình có phê duyệt
+Q2,Nối cảnh báo truy xuất sai quyền tới chủ hệ thống và DPO,AN_NINH,0 lượt đọc hồ sơ sai quyền không được phát hiện trong kiểm thử tuần,Số lượt trợ lý đọc hồ sơ sai quyền
+Q2,Tập diễn tập mức 1 và chốt quy trình khoanh vùng khi có lộ hồ sơ,CHU_HT,100% lần diễn tập khoanh vùng trong 30 phút,Thời gian khoanh vùng sự cố mức 1
+Q3,Cập nhật hợp đồng NovaLM về báo sự cố và kiểm toán bên thứ ba,PHAP_CHE,1 phụ lục SLA ký và 100% sự cố NCC báo trong 4 giờ theo SLA,Thời gian nhà cung cấp thông báo sự cố
+Q3,Rà chứng thư kiểm định độc lập còn hiệu lực của toàn bộ hệ thống CAP_3,RR_AI,100% CAP_3 có chứng thư kiểm định còn hiệu lực,Tỷ lệ hệ thống cấp 3 có kiểm định độc lập còn hiệu lực
+Q4,Vận hành bộ thử hồi quy GenAI và luồng phê duyệt phát hành độc lập,AN_NINH,100% bản phát hành có bằng chứng kiểm thử hồi quy đạt,Tỷ lệ ca kiểm thử hồi quy GenAI đạt
+Q4,Bồi dưỡng vai trò diễn tập và kiểm tra chứng từ xóa dữ liệu hết hạn,RR_AI,100% vai RACI hoàn tất diễn tập; 100% hồ sơ đến hạn được đối soát,Tỷ lệ người giữ vai hoàn tất diễn tập sự cố
