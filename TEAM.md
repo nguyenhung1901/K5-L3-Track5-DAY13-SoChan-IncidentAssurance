@@ -67,5 +67,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @ZuyNoNguyen
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Chu trình 2 phân tích 5 điều khoản còn thiếu của hợp đồng NovaLM (`ngay-13/dieu-khoan-thieu.csv`); soạn hồ sơ bảo vệ Capstone 5 mục (`capstone/bao-ve/bao-ve.md`) và bộ 8 slide trình bày 7 phút (`capstone/bao-ve/slide-bao-ve.md`); hoàn thiện Công nghệ bảo đảm Bài C (12 câu tấn công tiếng Việt gắn OWASP trong `cau-tan-cong.json` và hàm `so_sanh` trong `kiem_hoi_quy.py` phát hiện 4 hồi quy trên `c6 → c7` và lỗ hổng `A09`) và Bài D (niêm phong điểm kiểm `diem-kiem.json` 447 dòng và cây Merkle RFC 9162 trong `niem_phong.py`), đạt 10/10 tự chấm cùng nhóm; tổng hợp bảng nhận xét 5 bài A–E tại `ngay-13/cong-nghe.csv` và rà soát chốt `TEAM.md`.
+- Điều học được: Điều khoản hợp đồng nhà cung cấp AI phải ràng buộc bằng mốc giờ, quyền kiểm toán và cam kết không huấn luyện cụ thể thay vì ngôn từ mơ hồ như "thời gian hợp lý"; kiểm thử hồi quy chỉ có giá trị khi chạy trên đúng cấu hình sản xuất và bộ câu tấn công tự viết giúp lộ cả điểm mù của rào chắn hiện có (`A09`); niêm phong nhật ký bằng cây Merkle và nhân chứng độc lập là điều kiện cần để bằng chứng sự cố không bị cắt cụt hay sửa ngầm.
