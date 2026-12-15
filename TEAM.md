@@ -62,8 +62,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @Danh1126
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Hoàn thành Chu trình 1 phân loại 4 báo cáo sự cố (`ngay-13/phan-loai-su-co.csv`); thực hiện diễn tập 5 bước Lab 13, tra nhật ký xác định 12 lượt lộ/10 khách, áp dụng chế độ khoanh vùng `AN_TOAN` và kiểm chứng 0/12 lộ (`ngay-13/dien-tap.md`, `che-do-an-toan.txt`, `hanh-dong.csv`, `lab-13.md`, `ket-qua/`); hoàn thiện Công nghệ bảo đảm Bài A (tập 32 câu `nhan-pii.jsonl`, `do_luong`, `nhan_dien_ma_kh` + 11 ca thử) và Bài B (`KhoPhien` che/mở theo phiên) đạt 4/4 điểm tự chấm.
+- Điều học được: Xử lý sự cố phải dựa trên bằng chứng nhật ký thay vì lời kể, ưu tiên khoanh vùng và bảo toàn log trong 30 phút đầu trước khi tìm nguyên nhân gốc; đồng hồ 72 giờ chạy từ lúc phát hiện; bộ lọc regex đơn giản bỏ sót họ tên/địa chỉ nên cần kết hợp phân quyền truy xuất, cổng kiểm soát thay đổi và kho che cách ly theo phiên.
 
 ### @ZuyNoNguyen
 

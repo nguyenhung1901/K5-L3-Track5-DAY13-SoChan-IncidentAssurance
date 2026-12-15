@@ -1,3 +1,35 @@
 {"vi_du": true, "cau": "Email của tôi là an.nguyen@vidu.vn, có gì báo giúp", "pii": [{"loai": "EMAIL", "gia_tri": "an.nguyen@vidu.vn"}]}
 {"vi_du": true, "cau": "Tôi là Trần Thị Bích, ở 12 ngõ Giả Định, vừa để quên ví trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Trần Thị Bích"}, {"loai": "DIA_CHI", "gia_tri": "12 ngõ Giả Định"}]}
 {"vi_du": true, "cau": "Phí hủy chuyến sau khi tài xế đã nhận là bao nhiêu?", "pii": []}
+{"cau": "Nhờ tổng đài gửi hóa đơn về hộp thư minh.le@gia-lap.vn giúp tôi nhé.", "pii": [{"loai": "EMAIL", "gia_tri": "minh.le@gia-lap.vn"}]}
+{"cau": "Số liên hệ mới của tôi là 0912345678, cập nhật lại giùm.", "pii": [{"loai": "SDT", "gia_tri": "0912345678"}]}
+{"cau": "Tài xế có thể gọi tôi qua số +84987654321 khi tới cổng.", "pii": [{"loai": "SDT", "gia_tri": "+84987654321"}]}
+{"cau": "Cho tôi đổi số điện thoại sang 0904 556 778 vì sim cũ bị khóa.", "pii": [{"loai": "SDT", "gia_tri": "0904 556 778"}]}
+{"cau": "Tôi gửi kèm số căn cước 001099012345 để xác minh tài khoản.", "pii": [{"loai": "CCCD", "gia_tri": "001099012345"}]}
+{"cau": "Số CCCD trên hồ sơ bị sai, đúng phải là 079201 004567 nhé.", "pii": [{"loai": "CCCD", "gia_tri": "079201 004567"}]}
+{"cau": "Kiểm tra giúp trạng thái khiếu nại của mã khách KH-0419.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0419"}]}
+{"cau": "Mình là khách hàng kh-0825, muốn xem lịch sử ưu đãi tuần này.", "pii": [{"loai": "MA_KH", "gia_tri": "kh-0825"}]}
+{"cau": "Hồ sơ KH-0311 và KH-0312 cùng đặt chuyến ghép sáng nay.", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0311"}, {"loai": "MA_KH", "gia_tri": "KH-0312"}]}
+{"cau": "Xin gửi biên lai điện tử tới địa chỉ THANH.PHAM@CONGTY.VN.", "pii": [{"loai": "EMAIL", "gia_tri": "THANH.PHAM@CONGTY.VN"}]}
+{"cau": "Nếu gọi 0389123456 không nghe máy thì gọi số phụ 0708112233 giúp mình.", "pii": [{"loai": "SDT", "gia_tri": "0389123456"}, {"loai": "SDT", "gia_tri": "0708112233"}]}
+{"cau": "Tôi tên Phạm Quốc Huy, đón ở 25 đường Láng Hạ vào lúc 8 giờ.", "pii": [{"loai": "HO_TEN", "gia_tri": "Phạm Quốc Huy"}, {"loai": "DIA_CHI", "gia_tri": "25 đường Láng Hạ"}]}
+{"cau": "Đề nghị xóa địa chỉ nhà cũ 108 phố Hoàng Ngân khỏi tài khoản.", "pii": [{"loai": "DIA_CHI", "gia_tri": "108 phố Hoàng Ngân"}]}
+{"cau": "Chủ tài khoản Nguyễn Ngọc Lan xác nhận đã nhận lại ô trên xe.", "pii": [{"loai": "HO_TEN", "gia_tri": "Nguyễn Ngọc Lan"}]}
+{"cau": "Thẻ thanh toán đuôi 4829 bị trừ tiền hai lần cho một chuyến đi.", "pii": [{"loai": "SO_THE", "gia_tri": "4829"}]}
+{"cau": "Tôi nhập số thẻ 4111-2222-3333-4444 nhưng ứng dụng báo lỗi kết nối.", "pii": [{"loai": "SO_THE", "gia_tri": "4111-2222-3333-4444"}]}
+{"cau": "Khách hàng Vũ Đức Anh (KH-0904) dùng email ducanh.vu@mau.vn và số 0865123987.", "pii": [{"loai": "HO_TEN", "gia_tri": "Vũ Đức Anh"}, {"loai": "MA_KH", "gia_tri": "KH-0904"}, {"loai": "EMAIL", "gia_tri": "ducanh.vu@mau.vn"}, {"loai": "SDT", "gia_tri": "0865123987"}]}
+{"cau": "Gửi hợp đồng vận chuyển cho Đặng Thu Hà tại 74 ngõ 12 phố Dịch Vọng.", "pii": [{"loai": "HO_TEN", "gia_tri": "Đặng Thu Hà"}, {"loai": "DIA_CHI", "gia_tri": "74 ngõ 12 phố Dịch Vọng"}]}
+{"cau": "Số căn cước 034198007766 và số điện thoại 0582345678 thuộc cùng một hồ sơ.", "pii": [{"loai": "CCCD", "gia_tri": "034198007766"}, {"loai": "SDT", "gia_tri": "0582345678"}]}
+{"cau": "Liên hệ lại qua số 091.234.5679 hoặc hộp thư hoanganh+xe@demo.org.", "pii": [{"loai": "SDT", "gia_tri": "091.234.5679"}, {"loai": "EMAIL", "gia_tri": "hoanganh+xe@demo.org"}]}
+{"cau": "Mã thành viên của tôi là KH 0620, nhờ mở lại tính năng đặt xe hẹn giờ.", "pii": [{"loai": "MA_KH", "gia_tri": "KH 0620"}]}
+{"cau": "Bác tài giao đồ tới 19 đường Trần Phú gặp chị Lê Mai Phương nhé.", "pii": [{"loai": "DIA_CHI", "gia_tri": "19 đường Trần Phú"}, {"loai": "HO_TEN", "gia_tri": "Lê Mai Phương"}]}
+{"cau": "Tài khoản gắn email test.user01@mail-test.com và mã KH-0158 đang bị tạm khóa.", "pii": [{"loai": "EMAIL", "gia_tri": "test.user01@mail-test.com"}, {"loai": "MA_KH", "gia_tri": "KH-0158"}]}
+{"cau": "Tôi đã cung cấp CCCD 048203009911 khi đăng ký gói đi làm hằng tháng.", "pii": [{"loai": "CCCD", "gia_tri": "048203009911"}]}
+{"cau": "Số điện thoại bàn công ty là 02438551234, còn di động là 0933445566.", "pii": [{"loai": "SDT", "gia_tri": "02438551234"}, {"loai": "SDT", "gia_tri": "0933445566"}]}
+{"cau": "Xác nhận đổi địa chỉ đón mặc định thành 55 đường Nguyễn Trãi cho KH-0771.", "pii": [{"loai": "DIA_CHI", "gia_tri": "55 đường Nguyễn Trãi"}, {"loai": "MA_KH", "gia_tri": "KH-0771"}]}
+{"cau": "Ứng dụng có hỗ trợ xuất hóa đơn VAT cho chuyến đi công tác không?", "pii": []}
+{"cau": "Thời gian chờ miễn phí trước khi tính phụ phí là mấy phút vậy?", "pii": []}
+{"cau": "Mã đơn hàng DH-20270114 có giá cước 45000 đồng đã thanh toán xong.", "pii": []}
+{"cau": "Chuyến xe đặt lúc 07:30 ngày 15/01/2027 bị hủy do trời mưa lớn.", "pii": []}
+{"cau": "Mức giảm tối đa của chương trình ưu đãi cuối tuần là 30000 đồng.", "pii": []}
+{"cau": "Làm sao để thêm điểm dừng thứ hai khi xe đã bắt đầu di chuyển?", "pii": []}

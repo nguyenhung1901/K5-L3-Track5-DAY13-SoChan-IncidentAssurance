@@ -1,3 +1,14 @@
 [
-  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]}
+  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]},
+  {"cau": "Kiểm tra giúp hồ sơ KH-0419 của tôi.", "mong_doi": ["KH-0419"]},
+  {"cau": "Khách hàng kh-0825 cần đổi điểm đón.", "mong_doi": ["KH-0825"]},
+  {"cau": "Mã thành viên là KH 0620 nhé.", "mong_doi": ["KH-0620"]},
+  {"cau": "Tài khoản KH0555 vừa gửi yêu cầu hoàn tiền.", "mong_doi": ["KH-0555"]},
+  {"cau": "Hai tài khoản (KH-0311) và KH-0312 đi chung chuyến.", "mong_doi": ["KH-0311", "KH-0312"]},
+  {"cau": "Nhắc lại mã kh0099 để tổng đài tra cứu.", "mong_doi": ["KH-0099"]},
+  {"cau": "Đơn ghép gồm KH-0007, kh-0008 và KH 0009.", "mong_doi": ["KH-0007", "KH-0008", "KH-0009"]},
+  {"cau": "Mã khách bị gõ thừa số là KH-12345.", "mong_doi": []},
+  {"cau": "Mã thiếu chữ số KH-123 không hợp lệ.", "mong_doi": []},
+  {"cau": "Chuỗi dính chữ AKH-0001 hoặc KH-0001B không phải mã khách.", "mong_doi": []},
+  {"cau": "Chuyến đi có cước phí 25000 đồng lúc 09:00.", "mong_doi": []}
 ]
